@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "timestamp": "2026-12-03T10:15:00+07:00",
+  "device_id": "NEC-EDGE-001",
+  "area_id": "ID-JT-DEMO-001",
+  "measurements": {
+    "pv_power_kw": 42.8,
+    "load_power_kw": 61.2,
+    "grid_import_power_kw": 18.4,
+    "grid_export_power_kw": 0,
+    "voltage_v": 229.4,
+    "current_a": 18.7,
+    "power_factor": 0.96,
+    "frequency_hz": 50.02,
+    "pv_energy_today_kwh": 428.6,
+    "load_energy_today_kwh": 612.3,
+    "irradiance_w_m2": 684,
+    "module_temperature_c": 46.2,
+    "ambient_temperature_c": 32.1,
+    "relative_humidity_pct": 68,
+    "battery_soc_pct": null
+  },
+  "quality_flag": "good",
+  "source": "meter_gateway",
+  "note": "Contoh payload; bukan data aktual."
+}
